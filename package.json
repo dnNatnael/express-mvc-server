@@ -1,0 +1,13 @@
+{
+  "name": "express-mvc-server",
+  "version": "1.0.0",
+  "description": "Simple Express.js MVC backend",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
